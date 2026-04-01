@@ -1,0 +1,168 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #333;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.placar {
+  display: flex;
+  gap: 30px;
+}
+
+.placar span {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.arena {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+  min-height: 400px;
+  align-items: flex-start;
+}
+
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.card-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 10px;
+}
+
+.jogador-tag {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 5px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  overflow: hidden;
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 3px solid #333;
+}
+
+.card h3 {
+  margin: 10px 0 5px;
+  padding: 0 10px;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.card ul {
+  list-style: none;
+  padding: 0 10px;
+  margin: 10px 0;
+  flex: 1;
+}
+
+.card li {
+  margin: 5px 0;
+  font-size: 0.9rem;
+  color: #555;
+  display: flex;
+  justify-content: space-between;
+}
+
+.raridade {
+  padding: 8px 10px;
+  text-align: center;
+  font-weight: bold;
+  color: white;
+  margin-top: auto;
+}
+
+.raridade.comum {
+  background-color: #388eff;
+}
+
+.raridade.raro {
+  background-color: #ff9800;
+}
+
+.raridade.lendário {
+  background-color: #e72828;
+}
+
+.mensagem-rodada {
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+  background-color: #333;
+  padding: 15px;
+  border-radius: 8px;
+  margin: 10px auto;
+  max-width: 400px;
+}
+
+.painel-acoes {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+button {
+  padding: 12px 24px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  background-color: #3f3f3f;
+  color: white;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  font-weight: bold;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+button:active {
+  opacity: 1;
+}
